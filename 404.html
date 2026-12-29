@@ -13,8 +13,20 @@
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <title>The MES Method</title>
-    <script type="module" crossorigin src="/assets/index-CnM0HTxB.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Dc35FEDG.css">
+    <script>
+      window.__mesInstallPrompt = null;
+      window.__mesAppInstalled = false;
+      window.addEventListener("beforeinstallprompt", function (event) {
+        event.preventDefault();
+        window.__mesInstallPrompt = event;
+      });
+      window.addEventListener("appinstalled", function () {
+        window.__mesInstallPrompt = null;
+        window.__mesAppInstalled = true;
+      });
+    </script>
+    <script type="module" crossorigin src="/assets/index-0O68KCxu.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-B1KcAnWN.css">
   <link rel="manifest" href="/manifest.webmanifest"></head>
   <body>
     <div id="root"></div>
